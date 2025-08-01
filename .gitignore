@@ -1,0 +1,6 @@
+# Hide sensitive files
+data/config.py
+__pycache__/
+*.log
+
+venv/
